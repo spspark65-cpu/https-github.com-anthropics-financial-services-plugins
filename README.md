@@ -4,7 +4,7 @@ Claude Code plugins for financial services workflows.
 
 ## Plugins
 
-- **equity-research** — Skills, slash commands, and templates for equity research workflows: company analysis, DCF valuation, comparable-company analysis, and earnings review.
+- **equity-research** — Skills, slash commands, and templates for equity research workflows: company analysis, DCF valuation, comparable-company analysis, earnings review, initiating coverage, and thesis tracking.
 
 ## Installation
 
@@ -18,22 +18,40 @@ From a Claude Code session, add this repo as a plugin marketplace:
 ## Repository layout
 
 ```
+.claude-plugin/marketplace.json
 equity-research/
   .claude-plugin/plugin.json
   skills/
     equity-research/SKILL.md
     dcf-valuation/SKILL.md
     comp-analysis/SKILL.md
+    initiating-coverage/SKILL.md
+    thesis-tracker/SKILL.md
   commands/
     research-company.md
     dcf.md
     comps.md
     earnings-review.md
+    initiate.md
+    thesis-check.md
   templates/
     research-report.md
     dcf-model.md
     comp-table.md
+tests/
+  validate-plugin.sh
+.github/workflows/validate.yml
 ```
+
+## Validation
+
+Run locally before pushing:
+
+```
+bash tests/validate-plugin.sh
+```
+
+CI runs the same script on every push and PR.
 
 ## Disclaimer
 

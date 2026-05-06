@@ -41,8 +41,17 @@ Use `templates/research-report.md` as the skeleton. Sections:
 
 ## Quality bar
 
-- **Cite sources** for every number. Inline link to the 10-K page or press release.
-  Never invent figures. If a number is unavailable, say "n/a — not disclosed".
+- **Cite sources** for every number. Use this format:
+  - `[10-K FY24, p.42]` for 10-K page references
+  - `[10-Q Q3-FY25, p.12]` for quarterly filings
+  - `[8-K 2025-03-15]` for current reports
+  - `[Q3-FY25 call, 14:35]` for transcript quotes
+  - `[IR deck, slide 8]` for investor presentations
+- **Never fabricate numbers.** If a figure is not in a primary source you can
+  cite, write `n/a — not disclosed` and continue. Do not estimate, interpolate,
+  or paraphrase a figure you cannot point at. This rule overrides every other
+  output requirement — an incomplete report with citable numbers is correct;
+  a complete report with invented numbers is wrong.
 - **Stress-test the bull case**. The thesis section must include the strongest
   counter-argument, not just the upside.
 - **Distinguish facts from interpretation**. Use "the company reported" for facts and

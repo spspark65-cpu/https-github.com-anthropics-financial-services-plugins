@@ -9,6 +9,14 @@ Value a target by reference to multiples paid for similar public companies.
 
 ## Workflow
 
+> **Lock the peer set before computing the implied price.** Write down the
+> peer list (with selection rationale) as the first artifact of the analysis.
+> Once the implied valuation has been computed, the peer set must not be
+> edited to move the answer. If a peer is later excluded, document the
+> reason and re-run the analysis from scratch — do not silently swap.
+> This rule prevents *comps creep*, the most common abuse of trading-comp
+> analysis.
+
 1. **Define the peer set** (5–10 names). Selection criteria, in priority order:
    - Same revenue model and end markets.
    - Similar size (within 0.3×–3× of target by revenue or EV).

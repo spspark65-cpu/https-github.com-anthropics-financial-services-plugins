@@ -1,0 +1,23 @@
+{
+  "name": "financial-services-plugins",
+  "owner": {
+    "name": "Anthropic"
+  },
+  "plugins": [
+    {
+      "name": "equity-research",
+      "source": "./equity-research",
+      "description": "Equity research workflows: company analysis, DCF valuation, comparable-company analysis, earnings review, initiating coverage, and thesis tracking.",
+      "version": "0.2.0",
+      "category": "finance",
+      "keywords": [
+        "finance",
+        "equity",
+        "research",
+        "valuation",
+        "dcf",
+        "comps"
+      ]
+    }
+  ]
+}

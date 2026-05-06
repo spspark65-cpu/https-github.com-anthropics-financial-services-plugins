@@ -7,6 +7,16 @@ description: Build a discounted-cash-flow valuation for a public company. Use wh
 
 Build a transparent, auditable DCF. Prefer simple and explicit over clever.
 
+## Required header
+
+State explicitly at the top of every model:
+
+- **Currency** (USD, EUR, …) — every line in the model must be in this unit.
+- **Cash flow basis** — **nominal** (default) or **real**. If nominal cash
+  flows, the discount rate must also be nominal. Mixing them is a silent
+  error that misvalues by inflation.
+- **Valuation date** — the date as of which the discount factors are computed.
+
 ## Standard structure
 
 1. **Forecast horizon** — 5 or 10 years explicit, then a terminal value.
@@ -64,7 +74,11 @@ Use the `templates/dcf-model.md` skeleton.
 
 - Mixing nominal cash flows with a real discount rate (or vice versa).
 - Using statutory tax rate instead of effective without flagging.
-- Forgetting SBC — treat as a cash expense, not an add-back, unless you adjust the
-  share count.
+- **Stock-based compensation.** Default: treat SBC as a cash operating
+  expense (subtract from EBIT). If you choose to add SBC back, you must
+  also increase the diluted share count by the projected RSU/option
+  dilution over the forecast period — otherwise per-share value is
+  systematically overstated. Never both add SBC back **and** use today's
+  diluted share count.
 - Terminal growth ≥ WACC (mathematically infinite value — always wrong).
 - Anchoring to the current price by reverse-engineering assumptions.
