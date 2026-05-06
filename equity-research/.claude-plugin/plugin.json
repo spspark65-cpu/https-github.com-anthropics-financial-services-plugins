@@ -1,0 +1,16 @@
+{
+  "name": "equity-research",
+  "version": "0.1.0",
+  "description": "Equity research workflows: company analysis, DCF valuation, comparable-company analysis, earnings review.",
+  "author": {
+    "name": "Anthropic"
+  },
+  "keywords": [
+    "finance",
+    "equity",
+    "research",
+    "valuation",
+    "dcf",
+    "comps"
+  ]
+}
