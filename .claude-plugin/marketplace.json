@@ -18,6 +18,22 @@
         "dcf",
         "comps"
       ]
+    },
+    {
+      "name": "derivatives",
+      "source": "./derivatives",
+      "description": "Derivatives research workflows: options pricing and Greeks (Black-Scholes-Merton / Binomial CRR), multi-leg options strategy analysis, and portfolio risk metrics (VaR, CVaR, stress testing).",
+      "version": "0.1.0",
+      "category": "finance",
+      "keywords": [
+        "finance",
+        "derivatives",
+        "options",
+        "greeks",
+        "risk",
+        "var",
+        "black-scholes"
+      ]
     }
   ]
 }
