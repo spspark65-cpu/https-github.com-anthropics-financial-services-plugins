@@ -5,6 +5,7 @@ Claude Code plugins for financial services workflows.
 ## Plugins
 
 - **equity-research** — Skills, slash commands, and templates for equity research workflows: company analysis, DCF valuation, comparable-company analysis, earnings review, initiating coverage, and thesis tracking.
+- **derivatives** — Skills, slash commands, and templates for derivatives workflows: options pricing and Greeks (Black-Scholes-Merton / Binomial CRR), multi-leg strategy analysis (spreads, straddles, condors, etc.), and portfolio risk metrics (VaR, CVaR, stress testing).
 
 ## Installation
 
@@ -13,6 +14,7 @@ From a Claude Code session, add this repo as a plugin marketplace:
 ```
 /plugin marketplace add anthropics/financial-services-plugins
 /plugin install equity-research
+/plugin install derivatives
 ```
 
 ## Repository layout
@@ -38,6 +40,19 @@ equity-research/
     research-report.md
     dcf-model.md
     comp-table.md
+derivatives/
+  .claude-plugin/plugin.json
+  skills/
+    options-pricing/SKILL.md
+    options-strategy/SKILL.md
+    risk-metrics/SKILL.md
+  commands/
+    price-option.md
+    options-strategy.md
+    risk-metrics.md
+  templates/
+    options-analysis.md
+    risk-report.md
 tests/
   validate-plugin.sh
 .github/workflows/validate.yml

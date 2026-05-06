@@ -1,0 +1,17 @@
+{
+  "name": "derivatives",
+  "version": "0.1.0",
+  "description": "Derivatives research workflows: options pricing and Greeks, options strategy analysis, and portfolio risk metrics (VaR, Greeks aggregation, stress testing).",
+  "author": {
+    "name": "Anthropic"
+  },
+  "keywords": [
+    "finance",
+    "derivatives",
+    "options",
+    "greeks",
+    "risk",
+    "var",
+    "black-scholes"
+  ]
+}
