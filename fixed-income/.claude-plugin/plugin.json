@@ -1,0 +1,16 @@
+{
+  "name": "fixed-income",
+  "version": "0.1.0",
+  "description": "Fixed-income research workflows: bond analysis, yield-curve analysis, and credit-spread analysis.",
+  "author": {
+    "name": "Anthropic"
+  },
+  "keywords": [
+    "finance",
+    "fixed-income",
+    "bonds",
+    "credit",
+    "yield-curve",
+    "duration"
+  ]
+}
