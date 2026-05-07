@@ -33,6 +33,21 @@
         "yield-curve",
         "duration"
       ]
+    },
+    {
+      "name": "portfolio-monitoring",
+      "source": "./portfolio-monitoring",
+      "description": "Routine portfolio monitoring workflows: daily P&L and risk review, position-level risk monitoring, and performance attribution.",
+      "version": "0.1.0",
+      "category": "finance",
+      "keywords": [
+        "finance",
+        "portfolio",
+        "monitoring",
+        "risk",
+        "attribution",
+        "routine"
+      ]
     }
   ]
 }

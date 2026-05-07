@@ -6,6 +6,7 @@ Claude Code plugins for financial services workflows.
 
 - **equity-research** — Skills, slash commands, and templates for equity research workflows: company analysis, DCF valuation, comparable-company analysis, earnings review, initiating coverage, and thesis tracking.
 - **fixed-income** — Skills, slash commands, and templates for fixed-income workflows: bond analytics (price/yield/duration/convexity), yield-curve analysis, and credit-spread analysis.
+- **portfolio-monitoring** — Skills, slash commands, and templates for routine portfolio workflows: daily/weekly P&L review, position-level VaR and stress testing, and performance attribution.
 
 ## Installation
 
@@ -15,6 +16,7 @@ From a Claude Code session, add this repo as a plugin marketplace:
 /plugin marketplace add anthropics/financial-services-plugins
 /plugin install equity-research
 /plugin install fixed-income
+/plugin install portfolio-monitoring
 ```
 
 ## Repository layout
@@ -53,6 +55,19 @@ fixed-income/
   templates/
     bond-report.md
     credit-analysis.md
+portfolio-monitoring/
+  .claude-plugin/plugin.json
+  skills/
+    portfolio-review/SKILL.md
+    risk-monitor/SKILL.md
+    performance-attribution/SKILL.md
+  commands/
+    portfolio-review.md
+    risk-check.md
+    attribution.md
+  templates/
+    portfolio-dashboard.md
+    risk-report.md
 tests/
   validate-plugin.sh
 .github/workflows/validate.yml

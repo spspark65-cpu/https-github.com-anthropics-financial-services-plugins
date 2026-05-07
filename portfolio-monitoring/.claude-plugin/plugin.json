@@ -1,0 +1,16 @@
+{
+  "name": "portfolio-monitoring",
+  "version": "0.1.0",
+  "description": "Routine portfolio monitoring workflows: daily P&L and risk review, position-level risk monitoring, and performance attribution.",
+  "author": {
+    "name": "Anthropic"
+  },
+  "keywords": [
+    "finance",
+    "portfolio",
+    "monitoring",
+    "risk",
+    "attribution",
+    "routine"
+  ]
+}
