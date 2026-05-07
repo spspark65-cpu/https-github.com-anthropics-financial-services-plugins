@@ -18,6 +18,21 @@
         "dcf",
         "comps"
       ]
+    },
+    {
+      "name": "fixed-income",
+      "source": "./fixed-income",
+      "description": "Fixed-income research workflows: bond analysis, yield-curve analysis, and credit-spread analysis.",
+      "version": "0.1.0",
+      "category": "finance",
+      "keywords": [
+        "finance",
+        "fixed-income",
+        "bonds",
+        "credit",
+        "yield-curve",
+        "duration"
+      ]
     }
   ]
 }
